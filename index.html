@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LabIA+ — Organização e acesso a exames médicos</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="marca">
+      <span class="pulso">🧬</span>
+      <div>
+        LabIA+
+        <small>MOSTRA CIENTÍFICA</small>
+      </div>
+    </div>
+    <nav class="nav-acoes">
+      <button class="btn btn-fantasma" id="btnAbrirLogin">Entrar</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="hero-tag">Protótipo acadêmico · não validado clinicamente</span>
+      <h1>Exames organizados, leitura assistida por IA, decisão sempre do médico.</h1>
+      <p>
+        O LabIA+ reúne os exames de um paciente em um só lugar e destaca, para a equipe médica,
+        os pontos que merecem atenção primeiro — sem nunca substituir o julgamento clínico.
+      </p>
+      <div class="hero-cta">
+        <button class="btn btn-primario" id="btnAbrirLoginHero">Acessar plataforma</button>
+        <a class="btn btn-secundario" href="#como-funciona">Como funciona</a>
+      </div>
+    </section>
+
+    <section class="secao" id="como-funciona">
+      <div class="secao-titulo">
+        <span class="eyebrow">Como funciona</span>
+        <h2>Do exame coletado à triagem priorizada</h2>
+        <p>Um fluxo simples pensado para reduzir o tempo entre o resultado do exame e a atenção médica.</p>
+      </div>
+      <div class="fluxo">
+        <div class="fluxo-item">
+          <h4>Exame é lançado</h4>
+          <p>O resultado do laboratório entra na plataforma e é vinculado ao paciente.</p>
+        </div>
+        <div class="fluxo-item">
+          <h4>Leitura assistida</h4>
+          <p>Um modelo analisa os valores fora da faixa de referência e gera observações de apoio.</p>
+        </div>
+        <div class="fluxo-item">
+          <h4>Priorização</h4>
+          <p>Casos são organizados em níveis de urgência para orientar a ordem de atendimento.</p>
+        </div>
+        <div class="fluxo-item">
+          <h4>Revisão humana</h4>
+          <p>O médico responsável revisa cada caso e é sempre quem decide o diagnóstico.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="secao-titulo">
+        <span class="eyebrow">Sessões da plataforma</span>
+        <h2>O que você encontra por dentro</h2>
+      </div>
+      <div class="grade-cards">
+        <div class="card">
+          <div class="icone">📄</div>
+          <h3>Meus exames</h3>
+          <p>O paciente acessa resultados com valores de referência lado a lado, sem jargão técnico.</p>
+        </div>
+        <div class="card">
+          <div class="icone">🚦</div>
+          <h3>Fila de prioridade</h3>
+          <p>Pacientes agrupados por nível de urgência, para o médico revisar do mais crítico ao mais estável.</p>
+        </div>
+        <div class="card">
+          <div class="icone">🤖</div>
+          <h3>Notas geradas por IA</h3>
+          <p>Comentários automáticos apontando alterações relevantes, visíveis apenas para a equipe médica.</p>
+        </div>
+        <div class="card">
+          <div class="icone">🗓️</div>
+          <h3>Agenda do dia</h3>
+          <p>Visão rápida dos horários e pacientes marcados, sem sair da tela de trabalho.</p>
+        </div>
+        <div class="card">
+          <div class="icone">⬇️</div>
+          <h3>Exportação de laudos</h3>
+          <p>Download dos exames selecionados para arquivar ou compartilhar com o paciente.</p>
+        </div>
+        <div class="card">
+          <div class="icone">🔒</div>
+          <h3>Acesso segmentado</h3>
+          <p>Áreas distintas para paciente e médico, cada uma com as informações que lhe cabem.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="faixa-perfis">
+      <div class="secao">
+        <div class="secao-titulo">
+          <span class="eyebrow">Dois perfis</span>
+          <h2>Pensado para quem espera o resultado e para quem precisa agir sobre ele</h2>
+        </div>
+        <div class="perfis-grade">
+          <div class="perfil-card">
+            <h3>👤 Sou paciente</h3>
+            <ul>
+              <li>Acesso pelo código enviado junto ao pedido de exame</li>
+              <li>Resultado comparado com a faixa de normalidade</li>
+              <li>Download do exame em poucos cliques</li>
+            </ul>
+          </div>
+          <div class="perfil-card">
+            <h3>🩺 Sou médico</h3>
+            <ul>
+              <li>Login com usuário e senha da instituição</li>
+              <li>Fila de pacientes organizada por prioridade clínica</li>
+              <li>Apoio de IA para leitura rápida, com revisão sempre humana</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="aviso">
+        <span class="icone-aviso">⚠️</span>
+        <span>
+          O LabIA+ é um protótipo desenvolvido para fins de mostra científica. As observações geradas
+          por inteligência artificial são um apoio à leitura de exames e <strong>não constituem diagnóstico</strong>.
+          Toda decisão clínica deve ser tomada e validada por um médico responsável.
+        </span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p><strong>LabIA+</strong> — Projeto de mostra científica. Dados e autenticação nesta demonstração são fictícios.</p>
+  </footer>
+
+  <!-- Modal de login -->
+  <div class="overlay" id="overlayLogin">
+    <div class="modal">
+      <button class="modal-fechar" id="btnFecharLogin" aria-label="Fechar">✕</button>
+
+      <div id="viewPaciente">
+        <h2>Acessar exames</h2>
+        <p class="subtitulo">Informe o código enviado junto ao seu pedido de exame.</p>
+
+        <form id="formPaciente">
+          <div class="campo">
+            <label for="codigoPaciente">Código de acesso</label>
+            <input type="text" id="codigoPaciente" placeholder="Ex.: LBX-4821" autocomplete="off" />
+          </div>
+          <div class="modal-rodape">
+            <button type="submit" class="btn btn-primario">Entrar</button>
+          </div>
+        </form>
+
+        <button class="alterna-perfil" id="btnSouMedico" type="button">🩺 Sou um médico</button>
+      </div>
+
+      <div id="viewMedico" style="display:none;">
+        <h2>Acesso da equipe médica</h2>
+        <p class="subtitulo">Entre com seu login e senha institucionais.</p>
+
+        <form id="formMedico">
+          <div class="campo">
+            <label for="loginMedico">Login</label>
+            <input type="text" id="loginMedico" placeholder="usuario.sobrenome" autocomplete="off" />
+          </div>
+          <div class="campo">
+            <label for="senhaMedico">Senha</label>
+            <input type="password" id="senhaMedico" placeholder="••••••••" autocomplete="off" />
+          </div>
+          <div class="modal-rodape">
+            <button type="submit" class="btn btn-primario">Entrar</button>
+          </div>
+        </form>
+
+        <button class="alterna-perfil" id="btnSouPaciente" type="button">👤 Sou paciente</button>
+      </div>
+
+      <p class="erro-demo">Demonstração acadêmica — nenhuma credencial é validada de verdade.</p>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LabIA+ — Meus exames</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="marca">
+      <span class="pulso">🧬</span>
+      <div>
+        LabIA+
+        <small>ÁREA DO PACIENTE</small>
+      </div>
+    </div>
+    <nav class="nav-acoes">
+      <a class="btn btn-fantasma" href="index.html">Sair</a>
+    </nav>
+  </header>
+
+  <main class="pagina">
+    <div class="pagina-cabecalho">
+      <div>
+        <h1 id="tituloPaciente">Meus exames</h1>
+        <p id="subtituloPaciente">Resultado do seu exame de sangue mais recente.</p>
+      </div>
+    </div>
+
+    <div class="disclaimer-flutuante">
+      <span>⚠️</span>
+      <span>
+        Estes resultados são apresentados apenas para consulta. A interpretação e qualquer decisão
+        sobre diagnóstico ou tratamento devem ser feitas exclusivamente pelo seu médico.
+      </span>
+    </div>
+
+    <div class="ficha-exame">
+      <div class="ficha-exame-topo">
+        <div>
+          <h2 id="exameNomeLaboratorio">Hemograma completo + perfil metabólico</h2>
+          <span id="exameData">Coletado em —</span>
+        </div>
+      </div>
+
+      <table class="tabela-exame">
+        <thead>
+          <tr>
+            <th>Parâmetro</th>
+            <th>Resultado</th>
+            <th>Valores normais</th>
+            <th>Situação</th>
+          </tr>
+        </thead>
+        <tbody id="corpoTabelaExame">
+          <!-- preenchido via JS -->
+        </tbody>
+      </table>
+
+      <div class="ficha-exame-rodape">
+        <button class="btn btn-primario" id="btnDownloadExame">⬇️ Baixar exame (PDF)</button>
+      </div>
+    </div>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/paciente.js"></script>
+</body>
+</html>

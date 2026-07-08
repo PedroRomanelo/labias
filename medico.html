@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LabIA+ — Painel médico</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="marca">
+      <span class="pulso">🧬</span>
+      <div>
+        LabIA+
+        <small>ÁREA MÉDICA</small>
+      </div>
+    </div>
+    <nav class="nav-acoes">
+      <button class="btn btn-fantasma" id="btnAbrirAgenda">🗓️ Agenda</button>
+      <a class="btn btn-fantasma" href="index.html">Sair</a>
+    </nav>
+  </header>
+
+  <main class="pagina">
+    <div class="pagina-cabecalho">
+      <div>
+        <h1>Fila de exames por prioridade</h1>
+        <p>Casos organizados do mais urgente ao mais estável. Revise cada exame antes de qualquer decisão.</p>
+      </div>
+    </div>
+
+    <div class="disclaimer-flutuante">
+      <span>⚠️</span>
+      <span>
+        As observações de IA presentes nos exames são um apoio à leitura e <strong>não substituem</strong>
+        a avaliação clínica. O diagnóstico final é sempre responsabilidade do médico.
+      </span>
+    </div>
+
+    <div class="barra-acoes-medico">
+      <span class="contagem-selecionados"><strong id="qtdSelecionados">0</strong> paciente(s) selecionado(s)</span>
+      <button class="btn btn-primario" id="btnDownloadSelecionados" disabled>⬇️ Baixar exames selecionados</button>
+    </div>
+
+    <div id="listaPrioridades">
+      <!-- grupos de prioridade preenchidos via JS -->
+    </div>
+  </main>
+
+  <!-- Modal de exame -->
+  <div class="overlay" id="overlayExame">
+    <div class="modal modal-grande">
+      <button class="modal-fechar" id="btnFecharExame" aria-label="Fechar">✕</button>
+      <div class="exame-cabecalho-modal">
+        <div>
+          <h2 id="modalExameNome">—</h2>
+          <p class="subtitulo" id="modalExameMeta">—</p>
+        </div>
+        <span class="tag-prioridade" id="modalExamePrioridade">—</span>
+      </div>
+
+      <table class="tabela-exame">
+        <thead>
+          <tr>
+            <th>Parâmetro</th>
+            <th>Resultado</th>
+            <th>Valores normais</th>
+            <th>Situação</th>
+          </tr>
+        </thead>
+        <tbody id="modalExameCorpo"></tbody>
+      </table>
+
+      <div class="bloco-ia">
+        <div class="bloco-ia-topo"><span class="estrela">✦</span> Observação gerada por IA</div>
+        <p id="modalExameComentarioIA">—</p>
+        <div class="aviso-ia">
+          ⚠️ Conteúdo gerado automaticamente, visível apenas para a equipe médica. Requer revisão e confirmação humana antes de qualquer conduta.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal de agenda -->
+  <div class="overlay" id="overlayAgenda">
+    <div class="modal modal-grande">
+      <button class="modal-fechar" id="btnFecharAgenda" aria-label="Fechar">✕</button>
+      <h2>Agenda de hoje</h2>
+      <p class="subtitulo">Horários e pacientes marcados para o dia.</p>
+      <div class="lista-agenda" id="corpoAgenda"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/medico.js"></script>
+</body>
+</html>
